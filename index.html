@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ClearCare — Intelligent Patient Registration</title>
+    <meta
+      name="description"
+      content="A calm, accessible patient registration agent with guided conversational intake, document scanning, step-by-step forms, and digital check-in passes."
+    />
+    <meta property="og:title" content="ClearCare — Intelligent Patient Registration" />
+    <meta
+      property="og:description"
+      content="A calm, accessible patient registration agent with guided conversational intake, document scanning, step-by-step forms, and digital check-in passes."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('clearcare_theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+          var size = localStorage.getItem('clearcare_text_size');
+          if (size === 'large') {
+            document.documentElement.dataset.textSize = 'large';
+          } else if (size === 'xlarge') {
+            document.documentElement.dataset.textSize = 'xlarge';
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#f6f8f7] dark:bg-[#0b1211] text-[#112220] dark:text-[#edf4f2] antialiased selection:bg-[#0f766e]/20 dark:selection:bg-[#2dd4bf]/25">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

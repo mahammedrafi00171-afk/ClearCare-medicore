@@ -1,0 +1,6 @@
+{
+  "name": "ClearCare — Intelligent Patient Registration",
+  "description": "A calm, accessible patient registration agent with guided conversational intake, document scanning, step-by-step forms, and digital check-in passes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
